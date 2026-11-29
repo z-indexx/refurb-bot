@@ -121,6 +121,22 @@
    "t": "14-inch MacBook Pro Apple M4 Chip with 10-Core CPU and 10-Core GPU - Silver",
    "u": "/sg/shop/product/fcx14zp/a/refurbished-14-inch-macbook-pro-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-silver"
   },
+  "FCYT4ZP/A": {
+   "cat": "mac",
+   "d": {
+    "dimensionCapacity": "512gb",
+    "dimensionColor": "silver",
+    "dimensionRelYear": "2024",
+    "refurbClearModel": "macmini",
+    "tsMemorySize": "24gb"
+   },
+   "done": true,
+   "p": 1489.0,
+   "s": "2026-11-29T11:30:35+00:00",
+   "since": "2026-11-29T11:35:20+00:00",
+   "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
+   "u": "/sg/shop/product/fcyt4zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
+  },
   "FDE04ZP/A": {
    "cat": "mac",
    "d": {
@@ -1424,19 +1440,6 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "Mac mini Apple M4 Pro Chip with 12-Core CPU and 16-Core GPU, Gigabit Ethernet",
     "u": "/sg/shop/product/fcx44zp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-12-Core-CPU-and-16-Core-GPU-Gigabit-Ethernet-"
-   },
-   "FCYT4ZP/A": {
-    "d": {
-     "dimensionCapacity": "512gb",
-     "dimensionColor": "silver",
-     "dimensionRelYear": "2024",
-     "refurbClearModel": "macmini",
-     "tsMemorySize": "24gb"
-    },
-    "p": 1489.0,
-    "s": "2026-11-29T11:30:35+00:00",
-    "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
-    "u": "/sg/shop/product/fcyt4zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
    },
    "FD2P4ZP/A": {
     "d": {
