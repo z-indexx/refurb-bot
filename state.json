@@ -826,23 +826,6 @@
    "t": "14-inch MacBook Pro Apple M5 chip with 10-Core CPU and 10-Core GPU - Silver",
    "u": "/sg/shop/product/g1kn2zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver"
   },
-  "G1KN3ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "2tb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2025",
-    "dimensionScreensize": "14inch",
-    "refurbClearModel": "macbookpro",
-    "tsMemorySize": "32gb"
-   },
-   "done": true,
-   "p": 3319.0,
-   "s": "2026-11-24T09:15:32+00:00",
-   "since": "2026-12-02T02:10:26+00:00",
-   "t": "14-inch MacBook Pro Apple M5 chip with 10-Core CPU and 10-Core GPU - Silver",
-   "u": "/sg/shop/product/g1kn3zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver"
-  },
   "G1KZCZP/A": {
    "cat": "mac",
    "d": {
@@ -4184,6 +4167,20 @@
     "s": "2026-11-27T20:25:20+00:00",
     "t": "14-inch MacBook Pro Apple M5 chip with 10-Core CPU and 10-Core GPU, Nano-texture display - Silver",
     "u": "/sg/shop/product/g1km2zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Nano-texture-display-Silver"
+   },
+   "G1KN3ZP/A": {
+    "d": {
+     "dimensionCapacity": "2tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2025",
+     "dimensionScreensize": "14inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "32gb"
+    },
+    "p": 3319.0,
+    "s": "2026-12-02T02:15:24+00:00",
+    "t": "14-inch MacBook Pro Apple M5 chip with 10-Core CPU and 10-Core GPU - Silver",
+    "u": "/sg/shop/product/g1kn3zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver"
    },
    "G1KZ9ZP/A": {
     "d": {
