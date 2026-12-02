@@ -693,6 +693,23 @@
    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Silver",
    "u": "/sg/shop/product/g1gs2zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver"
   },
+  "G1H13ZP/A": {
+   "cat": "mac",
+   "d": {
+    "dimensionCapacity": "1tb",
+    "dimensionColor": "starlight",
+    "dimensionRelYear": "2025",
+    "dimensionScreensize": "15inch",
+    "refurbClearModel": "macbookair",
+    "tsMemorySize": "32gb"
+   },
+   "done": true,
+   "p": 2639.0,
+   "s": "2026-11-21T00:10:33+00:00",
+   "since": "2026-12-02T01:40:25+00:00",
+   "t": "15-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Starlight",
+   "u": "/sg/shop/product/g1h13zp/a/Refurbished-15-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Starlight"
+  },
   "G1H70ZP/A": {
    "cat": "mac",
    "d": {
@@ -3761,20 +3778,6 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "15-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Silver",
     "u": "/sg/shop/product/g1h04zp/a/Refurbished-15-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver"
-   },
-   "G1H13ZP/A": {
-    "d": {
-     "dimensionCapacity": "1tb",
-     "dimensionColor": "starlight",
-     "dimensionRelYear": "2025",
-     "dimensionScreensize": "15inch",
-     "refurbClearModel": "macbookair",
-     "tsMemorySize": "32gb"
-    },
-    "p": 2639.0,
-    "s": "2026-11-21T00:10:33+00:00",
-    "t": "15-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Starlight",
-    "u": "/sg/shop/product/g1h13zp/a/Refurbished-15-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Starlight"
    },
    "G1H23ZP/A": {
     "d": {
