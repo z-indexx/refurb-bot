@@ -4806,7 +4806,7 @@
   }
  },
  "suspect": {},
- "telegram_offset": 489482113,
+ "telegram_offset": 489482115,
  "version": 1,
  "watches": [
   {
@@ -4891,6 +4891,25 @@
     ],
     "nano": null,
     "ram": "48gb",
+    "size": "14inch",
+    "ssd": null,
+    "words": [],
+    "year": null
+   }
+  },
+  {
+   "added": "2026-12-07T01:20:30+00:00",
+   "cat": "mac",
+   "kind": "spec",
+   "spec": {
+    "case": null,
+    "chip": null,
+    "cores": [],
+    "max": null,
+    "mem": [],
+    "model": [],
+    "nano": null,
+    "ram": "64gb",
     "size": "14inch",
     "ssd": null,
     "words": [],
