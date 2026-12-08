@@ -321,23 +321,6 @@
    "t": "14-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU - Space Black",
    "u": "/sg/shop/product/fgdt4zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Space-Black"
   },
-  "FGED4ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "2tb",
-    "dimensionColor": "spaceblack",
-    "dimensionRelYear": "2026",
-    "dimensionScreensize": "16inch",
-    "refurbClearModel": "macbookpro",
-    "tsMemorySize": "36gb"
-   },
-   "done": true,
-   "p": 5099.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-12-04T08:45:30+00:00",
-   "t": "16-inch MacBook Pro Apple M5 Max chip with 18-Core CPU and 32-Core GPU - Space Black",
-   "u": "/sg/shop/product/fged4zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-32%E2%80%91Core-GPU-Space-Black"
-  },
   "FLY33ZP/A": {
    "cat": "mac",
    "d": {
@@ -2543,6 +2526,20 @@
     "t": "16-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU - Space Black",
     "u": "/sg/shop/product/fgec4zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Space-Black"
    },
+   "FGED4ZP/A": {
+    "d": {
+     "dimensionCapacity": "2tb",
+     "dimensionColor": "spaceblack",
+     "dimensionRelYear": "2026",
+     "dimensionScreensize": "16inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "36gb"
+    },
+    "p": 5099.0,
+    "s": "2026-12-08T01:15:24+00:00",
+    "t": "16-inch MacBook Pro Apple M5 Max chip with 18-Core CPU and 32-Core GPU - Space Black",
+    "u": "/sg/shop/product/fged4zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-32%E2%80%91Core-GPU-Space-Black"
+   },
    "FGEE4ZP/A": {
     "d": {
      "dimensionCapacity": "2tb",
@@ -3910,6 +3907,20 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "16-inch MacBook Pro Apple M4 Max Chip with 16-Core CPU and 40-Core GPU - Space Black",
     "u": "/sg/shop/product/g1fw4zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M4-Max-Chip-with-16%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Space-Black"
+   },
+   "G1FW5ZP/A": {
+    "d": {
+     "dimensionCapacity": "4tb",
+     "dimensionColor": "spaceblack",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "16inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "64gb"
+    },
+    "p": 7649.0,
+    "s": "2026-12-08T01:15:24+00:00",
+    "t": "16-inch MacBook Pro Apple M4 Max Chip with 16-Core CPU and 40-Core GPU - Space Black",
+    "u": "/sg/shop/product/g1fw5zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M4-Max-Chip-with-16%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Space-Black"
    },
    "G1FWGZP/A": {
     "d": {
