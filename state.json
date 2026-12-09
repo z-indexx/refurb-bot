@@ -387,21 +387,6 @@
    "t": "Mac Studio Apple M4 Max chip with 14-Core CPU and 32-Core GPU",
    "u": "/sg/shop/product/fu963zp/a/Refurbished-Mac-Studio-Apple-M4-Max-chip-with-14%E2%80%91Core-CPU-and-32%E2%80%91Core-GPU"
   },
-  "FU973ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "1tb",
-    "dimensionRelYear": "2025",
-    "refurbClearModel": "macstudio",
-    "tsMemorySize": "96gb"
-   },
-   "done": true,
-   "p": 6299.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-12-09T00:50:26+00:00",
-   "t": "Mac Studio Apple M3 Ultra chip with 28-Core CPU and 60-Core GPU",
-   "u": "/sg/shop/product/fu973zp/a/Refurbished-Mac-Studio-Apple-M3-Ultra-chip-with-28%E2%80%91Core-CPU-and-60%E2%80%91Core-GPU"
-  },
   "FU9D3ZP/A": {
    "cat": "mac",
    "d": {
@@ -2697,6 +2682,18 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "MacBook Neo Apple A18 Pro chip with Touch ID - Blush",
     "u": "/sg/shop/product/fhfj4zp/a/13%E2%80%91inch-macbook-neo-blush"
+   },
+   "FU973ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionRelYear": "2025",
+     "refurbClearModel": "macstudio",
+     "tsMemorySize": "96gb"
+    },
+    "p": 6299.0,
+    "s": "2026-12-09T00:55:20+00:00",
+    "t": "Mac Studio Apple M3 Ultra chip with 28-Core CPU and 60-Core GPU",
+    "u": "/sg/shop/product/fu973zp/a/Refurbished-Mac-Studio-Apple-M3-Ultra-chip-with-28%E2%80%91Core-CPU-and-60%E2%80%91Core-GPU"
    },
    "FW1H3ZP/A": {
     "d": {
