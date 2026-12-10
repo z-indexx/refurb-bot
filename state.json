@@ -1768,6 +1768,23 @@
    "t": "16-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU - Space Black",
    "u": "/sg/shop/product/g1n02zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Space-Black"
   },
+  "G1N08ZP/A": {
+   "cat": "mac",
+   "d": {
+    "dimensionCapacity": "2tb",
+    "dimensionColor": "spaceblack",
+    "dimensionRelYear": "2026",
+    "dimensionScreensize": "16inch",
+    "refurbClearModel": "macbookpro",
+    "tsMemorySize": "64gb"
+   },
+   "done": true,
+   "p": 5499.0,
+   "s": "2026-11-24T09:15:32+00:00",
+   "since": "2026-12-10T13:20:29+00:00",
+   "t": "16-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU, Nano-texture display - Space Black",
+   "u": "/sg/shop/product/g1n08zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black"
+  },
   "G1N27ZP/A": {
    "cat": "mac",
    "d": {
@@ -4773,20 +4790,6 @@
     "s": "2026-11-24T09:15:32+00:00",
     "t": "16-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU, Nano-texture display - Space Black",
     "u": "/sg/shop/product/g1n06zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black"
-   },
-   "G1N08ZP/A": {
-    "d": {
-     "dimensionCapacity": "2tb",
-     "dimensionColor": "spaceblack",
-     "dimensionRelYear": "2026",
-     "dimensionScreensize": "16inch",
-     "refurbClearModel": "macbookpro",
-     "tsMemorySize": "64gb"
-    },
-    "p": 5499.0,
-    "s": "2026-11-24T09:15:32+00:00",
-    "t": "16-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU, Nano-texture display - Space Black",
-    "u": "/sg/shop/product/g1n08zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black"
    },
    "G1N20ZP/A": {
     "d": {
