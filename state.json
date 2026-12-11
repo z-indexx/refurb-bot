@@ -1414,6 +1414,23 @@
    "t": "15-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Midnight",
    "u": "/sg/shop/product/g1ly2zp/a"
   },
+  "G1LZ0ZP/A": {
+   "cat": "mac",
+   "d": {
+    "dimensionCapacity": "512gb",
+    "dimensionColor": "skyblue",
+    "dimensionRelYear": "2026",
+    "dimensionScreensize": "15inch",
+    "refurbClearModel": "macbookair",
+    "tsMemorySize": "24gb"
+   },
+   "done": true,
+   "p": 2109.0,
+   "s": "2026-11-21T00:10:33+00:00",
+   "since": "2026-12-11T11:20:31+00:00",
+   "t": "15-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Sky Blue",
+   "u": "/sg/shop/product/g1lz0zp/a"
+  },
   "G1M22ZP/A": {
    "cat": "mac",
    "d": {
@@ -4635,20 +4652,6 @@
     "s": "2026-11-24T09:15:32+00:00",
     "t": "15-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Midnight",
     "u": "/sg/shop/product/g1ly3zp/a"
-   },
-   "G1LZ0ZP/A": {
-    "d": {
-     "dimensionCapacity": "512gb",
-     "dimensionColor": "skyblue",
-     "dimensionRelYear": "2026",
-     "dimensionScreensize": "15inch",
-     "refurbClearModel": "macbookair",
-     "tsMemorySize": "24gb"
-    },
-    "p": 2109.0,
-    "s": "2026-11-21T00:10:33+00:00",
-    "t": "15-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Sky Blue",
-    "u": "/sg/shop/product/g1lz0zp/a"
    },
    "G1MHAZP/A": {
     "d": {
