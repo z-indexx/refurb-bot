@@ -34,23 +34,6 @@
   ]
  },
  "gone": {
-  "FC654ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "512gb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2025",
-    "dimensionScreensize": "13inch",
-    "refurbClearModel": "macbookair",
-    "tsMemorySize": "24gb"
-   },
-   "done": true,
-   "p": 1749.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-11-22T11:45:29+00:00",
-   "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Silver",
-   "u": "/sg/shop/product/fc654zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver"
-  },
   "FC6A4ZP/A": {
    "cat": "mac",
    "d": {
@@ -84,40 +67,6 @@
    "since": "2026-11-18T08:45:26+00:00",
    "t": "15-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Silver",
    "u": "/sg/shop/product/fc6j4zp/a/Refurbished-15-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver"
-  },
-  "FC6T4ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "256gb",
-    "dimensionColor": "skyblue",
-    "dimensionRelYear": "2025",
-    "dimensionScreensize": "13inch",
-    "refurbClearModel": "macbookair",
-    "tsMemorySize": "16gb"
-   },
-   "done": true,
-   "p": 1239.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-12-01T03:35:21+00:00",
-   "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 8-Core GPU - Sky Blue",
-   "u": "/sg/shop/product/fc6t4zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-8%E2%80%91Core-GPU-Sky-Blue"
-  },
-  "FC6V4ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "512gb",
-    "dimensionColor": "skyblue",
-    "dimensionRelYear": "2025",
-    "dimensionScreensize": "13inch",
-    "refurbClearModel": "macbookair",
-    "tsMemorySize": "24gb"
-   },
-   "done": true,
-   "p": 1749.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-12-14T15:10:29+00:00",
-   "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Sky Blue",
-   "u": "/sg/shop/product/fc6v4zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Sky-Blue"
   },
   "FC7A4ZP/A": {
    "cat": "mac",
@@ -482,108 +431,6 @@
    "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
    "u": "/sg/shop/product/fu9e3zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
   },
-  "FW0W3ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "256gb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2025",
-    "dimensionScreensize": "13inch",
-    "refurbClearModel": "macbookair",
-    "tsMemorySize": "16gb"
-   },
-   "done": true,
-   "p": 1239.0,
-   "s": "2026-12-07T08:15:28+00:00",
-   "since": "2026-12-07T10:00:44+00:00",
-   "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 8-Core GPU - Silver",
-   "u": "/sg/shop/product/fw0w3zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-8%E2%80%91Core-GPU-Silver"
-  },
-  "FW0X3ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "512gb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2025",
-    "dimensionScreensize": "13inch",
-    "refurbClearModel": "macbookair",
-    "tsMemorySize": "16gb"
-   },
-   "done": true,
-   "p": 1499.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-12-03T01:50:27+00:00",
-   "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Silver",
-   "u": "/sg/shop/product/fw0x3zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver"
-  },
-  "FW0Y3ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "256gb",
-    "dimensionColor": "starlight",
-    "dimensionRelYear": "2025",
-    "dimensionScreensize": "13inch",
-    "refurbClearModel": "macbookair",
-    "tsMemorySize": "16gb"
-   },
-   "done": true,
-   "p": 1239.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-12-02T05:20:24+00:00",
-   "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 8-Core GPU - Starlight",
-   "u": "/sg/shop/product/fw0y3zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-8%E2%80%91Core-GPU-Starlight"
-  },
-  "FW103ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "512gb",
-    "dimensionColor": "starlight",
-    "dimensionRelYear": "2025",
-    "dimensionScreensize": "13inch",
-    "refurbClearModel": "macbookair",
-    "tsMemorySize": "16gb"
-   },
-   "done": true,
-   "p": 1499.0,
-   "s": "2026-12-08T10:25:21+00:00",
-   "since": "2026-12-08T10:35:20+00:00",
-   "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Starlight",
-   "u": "/sg/shop/product/fw103zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Starlight"
-  },
-  "FW123ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "256gb",
-    "dimensionColor": "midnight",
-    "dimensionRelYear": "2025",
-    "dimensionScreensize": "13inch",
-    "refurbClearModel": "macbookair",
-    "tsMemorySize": "16gb"
-   },
-   "done": true,
-   "p": 1239.0,
-   "s": "2026-12-08T20:40:30+00:00",
-   "since": "2026-12-09T00:20:26+00:00",
-   "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 8-Core GPU - Midnight",
-   "u": "/sg/shop/product/fw123zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-8%E2%80%91Core-GPU-Midnight"
-  },
-  "FW133ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "512gb",
-    "dimensionColor": "midnight",
-    "dimensionRelYear": "2025",
-    "dimensionScreensize": "13inch",
-    "refurbClearModel": "macbookair",
-    "tsMemorySize": "16gb"
-   },
-   "done": true,
-   "p": 1499.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-12-08T07:25:21+00:00",
-   "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Midnight",
-   "u": "/sg/shop/product/fw133zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Midnight"
-  },
   "FW1L3ZP/A": {
    "cat": "mac",
    "d": {
@@ -803,23 +650,6 @@
    "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
    "u": "/sg/shop/product/g1cf9zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
   },
-  "G1CT1ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "256gb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2025",
-    "dimensionScreensize": "13inch",
-    "refurbClearModel": "macbookair",
-    "tsMemorySize": "24gb"
-   },
-   "done": true,
-   "p": 1619.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-11-26T14:25:24+00:00",
-   "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Silver",
-   "u": "/sg/shop/product/g1ct1zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver"
-  },
   "G1CX1ZP/A": {
    "cat": "mac",
    "d": {
@@ -836,23 +666,6 @@
    "since": "2026-11-09T02:00:43+00:00",
    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Midnight",
    "u": "/sg/shop/product/g1cx1zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Midnight"
-  },
-  "G1E21ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "512gb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2024",
-    "dimensionScreensize": "24inch",
-    "refurbClearModel": "imac",
-    "tsMemorySize": "16gb"
-   },
-   "done": true,
-   "p": 1909.0,
-   "s": "2026-11-17T20:00:47+00:00",
-   "since": "2026-11-18T01:30:34+00:00",
-   "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU - Silver",
-   "u": "/sg/shop/product/g1e21zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Silver"
   },
   "G1E24ZP/A": {
    "cat": "mac",
@@ -1951,23 +1764,6 @@
    "t": "16-inch MacBook Pro Apple M5 Max chip with 18-Core CPU and 40-Core GPU, Nano-texture display - Space Black",
    "u": "/sg/shop/product/g1n27zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black"
   },
-  "G1N28ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "4tb",
-    "dimensionColor": "spaceblack",
-    "dimensionRelYear": "2026",
-    "dimensionScreensize": "16inch",
-    "refurbClearModel": "macbookpro",
-    "tsMemorySize": "128gb"
-   },
-   "done": true,
-   "p": 9969.0,
-   "s": "2026-11-06T10:20:27+00:00",
-   "since": "2026-11-07T06:55:21+00:00",
-   "t": "16-inch MacBook Pro Apple M5 Max chip with 18-Core CPU and 40-Core GPU, Nano-texture display - Space Black",
-   "u": "/sg/shop/product/g1n28zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black"
-  },
   "G1N29ZP/A": {
    "cat": "mac",
    "d": {
@@ -2038,6 +1834,20 @@
  },
  "snap": {
   "mac": {
+   "FC654ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2025",
+     "dimensionScreensize": "13inch",
+     "refurbClearModel": "macbookair",
+     "tsMemorySize": "24gb"
+    },
+    "p": 1749.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Silver",
+    "u": "/sg/shop/product/fc654zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver"
+   },
    "FC6C4ZP/A": {
     "d": {
      "dimensionCapacity": "512gb",
@@ -2080,6 +1890,20 @@
     "t": "15-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Midnight",
     "u": "/sg/shop/product/fc6l4zp/a/Refurbished-15-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Midnight"
    },
+   "FC6T4ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "skyblue",
+     "dimensionRelYear": "2025",
+     "dimensionScreensize": "13inch",
+     "refurbClearModel": "macbookair",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1239.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 8-Core GPU - Sky Blue",
+    "u": "/sg/shop/product/fc6t4zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-8%E2%80%91Core-GPU-Sky-Blue"
+   },
    "FC6U4ZP/A": {
     "d": {
      "dimensionCapacity": "512gb",
@@ -2093,6 +1917,20 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Sky Blue",
     "u": "/sg/shop/product/fc6u4zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Sky-Blue"
+   },
+   "FC6V4ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "skyblue",
+     "dimensionRelYear": "2025",
+     "dimensionScreensize": "13inch",
+     "refurbClearModel": "macbookair",
+     "tsMemorySize": "24gb"
+    },
+    "p": 1749.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Sky Blue",
+    "u": "/sg/shop/product/fc6v4zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Sky-Blue"
    },
    "FC7C4ZP/A": {
     "d": {
@@ -2874,6 +2712,90 @@
     "t": "MacBook Neo Apple A18 Pro chip with Touch ID - Blush",
     "u": "/sg/shop/product/fhfj4zp/a/13%E2%80%91inch-macbook-neo-blush"
    },
+   "FW0W3ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2025",
+     "dimensionScreensize": "13inch",
+     "refurbClearModel": "macbookair",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1239.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 8-Core GPU - Silver",
+    "u": "/sg/shop/product/fw0w3zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-8%E2%80%91Core-GPU-Silver"
+   },
+   "FW0X3ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2025",
+     "dimensionScreensize": "13inch",
+     "refurbClearModel": "macbookair",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1499.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Silver",
+    "u": "/sg/shop/product/fw0x3zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver"
+   },
+   "FW0Y3ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "starlight",
+     "dimensionRelYear": "2025",
+     "dimensionScreensize": "13inch",
+     "refurbClearModel": "macbookair",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1239.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 8-Core GPU - Starlight",
+    "u": "/sg/shop/product/fw0y3zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-8%E2%80%91Core-GPU-Starlight"
+   },
+   "FW103ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "starlight",
+     "dimensionRelYear": "2025",
+     "dimensionScreensize": "13inch",
+     "refurbClearModel": "macbookair",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1499.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Starlight",
+    "u": "/sg/shop/product/fw103zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Starlight"
+   },
+   "FW123ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "midnight",
+     "dimensionRelYear": "2025",
+     "dimensionScreensize": "13inch",
+     "refurbClearModel": "macbookair",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1239.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 8-Core GPU - Midnight",
+    "u": "/sg/shop/product/fw123zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-8%E2%80%91Core-GPU-Midnight"
+   },
+   "FW133ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "midnight",
+     "dimensionRelYear": "2025",
+     "dimensionScreensize": "13inch",
+     "refurbClearModel": "macbookair",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1499.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Midnight",
+    "u": "/sg/shop/product/fw133zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Midnight"
+   },
    "FW1H3ZP/A": {
     "d": {
      "dimensionCapacity": "512gb",
@@ -2929,6 +2851,20 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU - Silver",
     "u": "/sg/shop/product/fwuc3zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Silver"
+   },
+   "FWUD3ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "yellow",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1659.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU - Yellow",
+    "u": "/sg/shop/product/fwud3zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Yellow"
    },
    "FWUE3ZP/A": {
     "d": {
@@ -2986,6 +2922,20 @@
     "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU - Purple",
     "u": "/sg/shop/product/fwuh3zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Purple"
    },
+   "FWUJ3ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "orange",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1659.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU - Orange",
+    "u": "/sg/shop/product/fwuj3zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Orange"
+   },
    "FWUU3ZP/A": {
     "d": {
      "dimensionCapacity": "256gb",
@@ -3027,6 +2977,20 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "24-inch iMac Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet - Yellow",
     "u": "/sg/shop/product/fwuw3zp/a/refurbished-24-inch-imac-apple-m4-chip-with-10-core-cpu-and-10-core-gpu-gigabit-ethernet-yellow"
+   },
+   "FWUX3ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "yellow",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "16gb"
+    },
+    "p": 2169.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet - Yellow",
+    "u": "/sg/shop/product/fwux3zp/a/refurbished-24-inch-imac-apple-m4-chip-with-10-core-cpu-and-10-core-gpu-gigabit-ethernet-yellow"
    },
    "FWUY3ZP/A": {
     "d": {
@@ -3378,6 +3342,20 @@
     "t": "14-inch MacBook Pro Apple M3 Max Chip with 16-Core CPU and 40-Core GPU - Space Black",
     "u": "/sg/shop/product/g1audzp/a/refurbished-14-inch-macbook-pro-apple-m3-max-chip-with-16%E2%80%91core-cpu-and-40%E2%80%91core-gpu-space-black"
    },
+   "G1CT1ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2025",
+     "dimensionScreensize": "13inch",
+     "refurbClearModel": "macbookair",
+     "tsMemorySize": "24gb"
+    },
+    "p": 1619.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Silver",
+    "u": "/sg/shop/product/g1ct1zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver"
+   },
    "G1CU0ZP/A": {
     "d": {
      "dimensionCapacity": "1tb",
@@ -3504,6 +3482,62 @@
     "t": "14-inch MacBook Pro Apple M4 Chip with 10-Core CPU and 10-Core GPU, Nano-texture display - Space Black",
     "u": "/sg/shop/product/g1dt1zp/a/refurbished-14-inch-macbook-pro-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-nano-texture-display-space-black"
    },
+   "G1E20ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1699.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU, Gigabit Ethernet - Silver",
+    "u": "/sg/shop/product/g1e20zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Gigabit-Ethernet-Silver"
+   },
+   "G1E21ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1909.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU - Silver",
+    "u": "/sg/shop/product/g1e21zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Silver"
+   },
+   "G1E22ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "16gb"
+    },
+    "p": 2299.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU - Silver",
+    "u": "/sg/shop/product/g1e22zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Silver"
+   },
+   "G1E25ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "24gb"
+    },
+    "p": 2549.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU - Silver",
+    "u": "/sg/shop/product/g1e25zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Silver"
+   },
    "G1E30ZP/A": {
     "d": {
      "dimensionCapacity": "256gb",
@@ -3517,6 +3551,34 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU, Gigabit Ethernet - Yellow",
     "u": "/sg/shop/product/g1e30zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Gigabit-Ethernet-Yellow"
+   },
+   "G1E41ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "green",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1909.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU - Green",
+    "u": "/sg/shop/product/g1e41zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Green"
+   },
+   "G1E50ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "blue",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1699.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU, Gigabit Ethernet - Blue",
+    "u": "/sg/shop/product/g1e50zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Gigabit-Ethernet-Blue"
    },
    "G1E51ZP/A": {
     "d": {
@@ -3546,6 +3608,20 @@
     "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU - Blue",
     "u": "/sg/shop/product/g1e52zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Blue"
    },
+   "G1E53ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "blue",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "24gb"
+    },
+    "p": 1909.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU - Blue",
+    "u": "/sg/shop/product/g1e53zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Blue"
+   },
    "G1E60ZP/A": {
     "d": {
      "dimensionCapacity": "256gb",
@@ -3559,6 +3635,34 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU, Gigabit Ethernet - Pink",
     "u": "/sg/shop/product/g1e60zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Gigabit-Ethernet-Pink"
+   },
+   "G1E70ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "purple",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1699.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU, Gigabit Ethernet - Purple",
+    "u": "/sg/shop/product/g1e70zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Gigabit-Ethernet-Purple"
+   },
+   "G1E72ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "purple",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "16gb"
+    },
+    "p": 2299.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU - Purple",
+    "u": "/sg/shop/product/g1e72zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Purple"
    },
    "G1EH1ZP/A": {
     "d": {
@@ -3587,6 +3691,20 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "24-inch iMac Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet, Nano-texture glass - Yellow",
     "u": "/sg/shop/product/g1ek2zp/a/refurbished-24-inch-imac-apple-m4-chip-with-10-core-cpu-and-10-core-gpu-gigabit-ethernet-nano-texture-glass-yellow"
+   },
+   "G1EM2ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "green",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "24gb"
+    },
+    "p": 2429.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet, Nano-texture glass - Green",
+    "u": "/sg/shop/product/g1em2zp/a/refurbished-24-inch-imac-apple-m4-chip-with-10-core-cpu-and-10-core-gpu-gigabit-ethernet-nano-texture-glass-green"
    },
    "G1EN0ZP/A": {
     "d": {
@@ -4260,6 +4378,20 @@
     "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Sky Blue",
     "u": "/sg/shop/product/g1h90zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Sky-Blue"
    },
+   "G1H93ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "skyblue",
+     "dimensionRelYear": "2025",
+     "dimensionScreensize": "13inch",
+     "refurbClearModel": "macbookair",
+     "tsMemorySize": "32gb"
+    },
+    "p": 2389.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Sky Blue",
+    "u": "/sg/shop/product/g1h93zp/a/Refurbished-13-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Sky-Blue"
+   },
    "G1H94ZP/A": {
     "d": {
      "dimensionCapacity": "2tb",
@@ -4329,6 +4461,34 @@
     "t": "Mac mini Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU, 10Gb Ethernet",
     "u": "/sg/shop/product/g1jvkzp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-10Gb-Ethernet-"
    },
+   "G1K10ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "24gb"
+    },
+    "p": 2809.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet - Silver",
+    "u": "/sg/shop/product/g1k10zp/a/refurbished-24-inch-imac-apple-m4-chip-with-10-core-cpu-and-10-core-gpu-gigabit-ethernet-silver"
+   },
+   "G1K15ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "32gb"
+    },
+    "p": 3069.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet - Silver",
+    "u": "/sg/shop/product/g1k15zp/a/refurbished-24-inch-imac-apple-m4-chip-with-10-core-cpu-and-10-core-gpu-gigabit-ethernet-silver"
+   },
    "G1K20ZP/A": {
     "d": {
      "dimensionCapacity": "1tb",
@@ -4370,6 +4530,20 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "24-inch iMac Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet, Nano-texture glass - Green",
     "u": "/sg/shop/product/g1k31zp/a/refurbished-24-inch-imac-apple-m4-chip-with-10-core-cpu-and-10-core-gpu-gigabit-ethernet-nano-texture-glass-green"
+   },
+   "G1K35ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "green",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "32gb"
+    },
+    "p": 3069.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet - Green",
+    "u": "/sg/shop/product/g1k35zp/a/refurbished-24-inch-imac-apple-m4-chip-with-10-core-cpu-and-10-core-gpu-gigabit-ethernet-green"
    },
    "G1K3AZP/A": {
     "d": {
@@ -4859,6 +5033,20 @@
     "s": "2026-11-24T09:15:32+00:00",
     "t": "16-inch MacBook Pro Apple M5 Max chip with 18-Core CPU and 40-Core GPU, Nano-texture display - Space Black",
     "u": "/sg/shop/product/g1n24zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black"
+   },
+   "G1N28ZP/A": {
+    "d": {
+     "dimensionCapacity": "4tb",
+     "dimensionColor": "spaceblack",
+     "dimensionRelYear": "2026",
+     "dimensionScreensize": "16inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "128gb"
+    },
+    "p": 9969.0,
+    "s": "2026-12-15T09:10:29+00:00",
+    "t": "16-inch MacBook Pro Apple M5 Max chip with 18-Core CPU and 40-Core GPU, Nano-texture display - Space Black",
+    "u": "/sg/shop/product/g1n28zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black"
    },
    "G1N2BZP/A": {
     "d": {
