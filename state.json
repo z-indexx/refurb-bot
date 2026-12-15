@@ -321,6 +321,20 @@
    "t": "15-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Silver",
    "u": "/sg/shop/product/fdvc4zp/a"
   },
+  "FFEW4ZP/A": {
+   "cat": "mac",
+   "d": {
+    "dimensionRelYear": "2026",
+    "dimensionScreensize": "27inch",
+    "refurbClearModel": "display"
+   },
+   "done": true,
+   "p": 2289.0,
+   "s": "2026-11-21T00:10:33+00:00",
+   "since": "2026-12-15T07:20:27+00:00",
+   "t": "Studio Display - Standard glass - Tilt- and height-adjustable stand",
+   "u": "/sg/shop/product/ffew4zp/a/Refurbished-Studio-Display-Standard-glass-Tilt-and-height-adjustable-stand"
+  },
   "FGDP4ZP/A": {
    "cat": "mac",
    "d": {
@@ -2546,17 +2560,6 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "Studio Display XDR - Nano-texture glass - VESA mount adapter",
     "u": "/sg/shop/product/ffeq4zp/a/nano-texture-glass-vesa-mount-adapter"
-   },
-   "FFEW4ZP/A": {
-    "d": {
-     "dimensionRelYear": "2026",
-     "dimensionScreensize": "27inch",
-     "refurbClearModel": "display"
-    },
-    "p": 2289.0,
-    "s": "2026-11-21T00:10:33+00:00",
-    "t": "Studio Display - Standard glass - Tilt- and height-adjustable stand",
-    "u": "/sg/shop/product/ffew4zp/a/Refurbished-Studio-Display-Standard-glass-Tilt-and-height-adjustable-stand"
    },
    "FFEX4ZP/A": {
     "d": {
