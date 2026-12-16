@@ -968,23 +968,6 @@
    "t": "Mac mini Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU, Gigabit Ethernet",
    "u": "/sg/shop/product/g1jvgzp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-Gigabit-Ethernet-"
   },
-  "G1K10ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "1tb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2024",
-    "dimensionScreensize": "24inch",
-    "refurbClearModel": "imac",
-    "tsMemorySize": "24gb"
-   },
-   "done": true,
-   "p": 2809.0,
-   "s": "2026-12-15T09:10:29+00:00",
-   "since": "2026-12-16T07:00:48+00:00",
-   "t": "24-inch iMac Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet - Silver",
-   "u": "/sg/shop/product/g1k10zp/a/refurbished-24-inch-imac-apple-m4-chip-with-10-core-cpu-and-10-core-gpu-gigabit-ethernet-silver"
-  },
   "G1KK2ZP/A": {
    "cat": "mac",
    "d": {
@@ -4454,6 +4437,20 @@
     "s": "2026-12-10T20:30:37+00:00",
     "t": "Mac mini Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU, 10Gb Ethernet",
     "u": "/sg/shop/product/g1jvkzp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-10Gb-Ethernet-"
+   },
+   "G1K10ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "24inch",
+     "refurbClearModel": "imac",
+     "tsMemorySize": "24gb"
+    },
+    "p": 2809.0,
+    "s": "2026-12-16T07:05:30+00:00",
+    "t": "24-inch iMac Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet - Silver",
+    "u": "/sg/shop/product/g1k10zp/a/refurbished-24-inch-imac-apple-m4-chip-with-10-core-cpu-and-10-core-gpu-gigabit-ethernet-silver"
    },
    "G1K15ZP/A": {
     "d": {
