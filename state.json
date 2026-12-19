@@ -1186,6 +1186,23 @@
    "t": "13-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Silver",
    "u": "/sg/shop/product/g1l22zp/a"
   },
+  "G1L23ZP/A": {
+   "cat": "mac",
+   "d": {
+    "dimensionCapacity": "2tb",
+    "dimensionColor": "silver",
+    "dimensionRelYear": "2026",
+    "dimensionScreensize": "13inch",
+    "refurbClearModel": "macbookair",
+    "tsMemorySize": "32gb"
+   },
+   "done": true,
+   "p": 3139.0,
+   "s": "2026-11-21T00:10:33+00:00",
+   "since": "2026-12-19T00:10:30+00:00",
+   "t": "13-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Silver",
+   "u": "/sg/shop/product/g1l23zp/a"
+  },
   "G1L30ZP/A": {
    "cat": "mac",
    "d": {
@@ -4810,20 +4827,6 @@
     "s": "2026-12-15T10:15:29+00:00",
     "t": "13-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Silver",
     "u": "/sg/shop/product/g1l01zp/a"
-   },
-   "G1L23ZP/A": {
-    "d": {
-     "dimensionCapacity": "2tb",
-     "dimensionColor": "silver",
-     "dimensionRelYear": "2026",
-     "dimensionScreensize": "13inch",
-     "refurbClearModel": "macbookair",
-     "tsMemorySize": "32gb"
-    },
-    "p": 3139.0,
-    "s": "2026-11-21T00:10:33+00:00",
-    "t": "13-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Silver",
-    "u": "/sg/shop/product/g1l23zp/a"
    },
    "G1L24ZP/A": {
     "d": {
