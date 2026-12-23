@@ -1518,6 +1518,23 @@
    "t": "14-inch MacBook Pro Apple M5 Max chip with 18-Core CPU and 40-Core GPU - Space Black",
    "u": "/sg/shop/product/g1mnezp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Space-Black"
   },
+  "G1MW2ZP/A": {
+   "cat": "mac",
+   "d": {
+    "dimensionCapacity": "1tb",
+    "dimensionColor": "silver",
+    "dimensionRelYear": "2026",
+    "dimensionScreensize": "16inch",
+    "refurbClearModel": "macbookpro",
+    "tsMemorySize": "64gb"
+   },
+   "done": true,
+   "p": 4669.0,
+   "s": "2026-12-21T10:05:25+00:00",
+   "since": "2026-12-23T10:25:29+00:00",
+   "t": "16-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU - Silver",
+   "u": "/sg/shop/product/g1mw2zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Silver"
+  },
   "G1MW7ZP/A": {
    "cat": "mac",
    "d": {
@@ -5372,20 +5389,6 @@
     "s": "2026-12-21T10:05:25+00:00",
     "t": "16-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU, Nano-texture display - Silver",
     "u": "/sg/shop/product/g1mw0zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Silver"
-   },
-   "G1MW2ZP/A": {
-    "d": {
-     "dimensionCapacity": "1tb",
-     "dimensionColor": "silver",
-     "dimensionRelYear": "2026",
-     "dimensionScreensize": "16inch",
-     "refurbClearModel": "macbookpro",
-     "tsMemorySize": "64gb"
-    },
-    "p": 4669.0,
-    "s": "2026-12-21T10:05:25+00:00",
-    "t": "16-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU - Silver",
-    "u": "/sg/shop/product/g1mw2zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Silver"
    },
    "G1MY2ZP/A": {
     "d": {
