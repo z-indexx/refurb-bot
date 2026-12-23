@@ -1194,6 +1194,23 @@
    "t": "15-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Starlight",
    "u": "/sg/shop/product/g1lt1zp/a"
   },
+  "G1LV2ZP/A": {
+   "cat": "mac",
+   "d": {
+    "dimensionCapacity": "1tb",
+    "dimensionColor": "starlight",
+    "dimensionRelYear": "2026",
+    "dimensionScreensize": "15inch",
+    "refurbClearModel": "macbookair",
+    "tsMemorySize": "32gb"
+   },
+   "done": true,
+   "p": 2759.0,
+   "s": "2026-12-23T18:10:35+00:00",
+   "since": "2026-12-23T18:15:35+00:00",
+   "t": "15-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Starlight",
+   "u": "/sg/shop/product/g1lv2zp/a"
+  },
   "G1LW1ZP/A": {
    "cat": "mac",
    "d": {
@@ -5171,20 +5188,6 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "15-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Starlight",
     "u": "/sg/shop/product/g1lt0zp/a"
-   },
-   "G1LV2ZP/A": {
-    "d": {
-     "dimensionCapacity": "1tb",
-     "dimensionColor": "starlight",
-     "dimensionRelYear": "2026",
-     "dimensionScreensize": "15inch",
-     "refurbClearModel": "macbookair",
-     "tsMemorySize": "32gb"
-    },
-    "p": 2759.0,
-    "s": "2026-12-23T18:10:35+00:00",
-    "t": "15-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Starlight",
-    "u": "/sg/shop/product/g1lv2zp/a"
    },
    "G1LV3ZP/A": {
     "d": {
