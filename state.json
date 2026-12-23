@@ -1,7 +1,7 @@
 {
  "daily": {
   "counts": {
-   "restock": 1,
+   "restock": 3,
    "soldout": 2
   },
   "last": "2026-12-23"
@@ -104,38 +104,6 @@
    "since": "2026-11-10T06:40:29+00:00",
    "t": "14-inch MacBook Pro Apple M4 Chip with 10-Core CPU and 10-Core GPU - Silver",
    "u": "/sg/shop/product/fcx14zp/a/refurbished-14-inch-macbook-pro-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-silver"
-  },
-  "FCX44ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "512gb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2024",
-    "refurbClearModel": "macmini",
-    "tsMemorySize": "24gb"
-   },
-   "done": true,
-   "p": 1949.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-12-07T00:45:26+00:00",
-   "t": "Mac mini Apple M4 Pro Chip with 12-Core CPU and 16-Core GPU, Gigabit Ethernet",
-   "u": "/sg/shop/product/fcx44zp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-12-Core-CPU-and-16-Core-GPU-Gigabit-Ethernet-"
-  },
-  "FCYT4ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "512gb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2024",
-    "refurbClearModel": "macmini",
-    "tsMemorySize": "24gb"
-   },
-   "done": true,
-   "p": 1489.0,
-   "s": "2026-11-29T11:30:35+00:00",
-   "since": "2026-11-29T11:35:20+00:00",
-   "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
-   "u": "/sg/shop/product/fcyt4zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
   },
   "FDE04ZP/A": {
    "cat": "mac",
@@ -253,40 +221,6 @@
    "t": "Studio Display - Standard glass - Tilt- and height-adjustable stand",
    "u": "/sg/shop/product/ffew4zp/a/Refurbished-Studio-Display-Standard-glass-Tilt-and-height-adjustable-stand"
   },
-  "FGDP4ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "2tb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2026",
-    "dimensionScreensize": "14inch",
-    "refurbClearModel": "macbookpro",
-    "tsMemorySize": "24gb"
-   },
-   "done": true,
-   "p": 3819.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-12-03T16:20:28+00:00",
-   "t": "14-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU - Silver",
-   "u": "/sg/shop/product/fgdp4zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Silver"
-  },
-  "FGDT4ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "2tb",
-    "dimensionColor": "spaceblack",
-    "dimensionRelYear": "2026",
-    "dimensionScreensize": "14inch",
-    "refurbClearModel": "macbookpro",
-    "tsMemorySize": "24gb"
-   },
-   "done": true,
-   "p": 3819.0,
-   "s": "2026-11-24T07:50:26+00:00",
-   "since": "2026-11-24T09:15:32+00:00",
-   "t": "14-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU - Space Black",
-   "u": "/sg/shop/product/fgdt4zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Space-Black"
-  },
   "FLY33ZP/A": {
    "cat": "mac",
    "d": {
@@ -367,38 +301,6 @@
    "since": "2026-12-09T01:00:44+00:00",
    "t": "Mac Studio Apple M3 Ultra chip with 28-Core CPU and 60-Core GPU",
    "u": "/sg/shop/product/fu973zp/a/Refurbished-Mac-Studio-Apple-M3-Ultra-chip-with-28%E2%80%91Core-CPU-and-60%E2%80%91Core-GPU"
-  },
-  "FU9D3ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "256gb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2024",
-    "refurbClearModel": "macmini",
-    "tsMemorySize": "16gb"
-   },
-   "done": true,
-   "p": 979.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-11-25T07:00:42+00:00",
-   "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
-   "u": "/sg/shop/product/fu9d3zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
-  },
-  "FU9E3ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "512gb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2024",
-    "refurbClearModel": "macmini",
-    "tsMemorySize": "16gb"
-   },
-   "done": true,
-   "p": 1229.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-12-07T04:15:30+00:00",
-   "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
-   "u": "/sg/shop/product/fu9e3zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
   },
   "FW123ZP/A": {
    "cat": "mac",
@@ -619,22 +521,6 @@
    "since": "2026-11-12T01:35:20+00:00",
    "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, 10Gb Ethernet",
    "u": "/sg/shop/product/g1cf0zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-10Gb-Ethernet-"
-  },
-  "G1CF9ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "256gb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2024",
-    "refurbClearModel": "macmini",
-    "tsMemorySize": "24gb"
-   },
-   "done": true,
-   "p": 1229.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-11-30T07:25:22+00:00",
-   "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
-   "u": "/sg/shop/product/g1cf9zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
   },
   "G1CX1ZP/A": {
    "cat": "mac",
@@ -938,22 +824,6 @@
    "since": "2026-11-25T19:00:44+00:00",
    "t": "Mac mini Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU, Gigabit Ethernet",
    "u": "/sg/shop/product/g1jv7zp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-Gigabit-Ethernet-"
-  },
-  "G1JV8ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "1tb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2024",
-    "refurbClearModel": "macmini",
-    "tsMemorySize": "48gb"
-   },
-   "done": true,
-   "p": 3479.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-11-25T11:50:27+00:00",
-   "t": "Mac mini Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU, 10Gb Ethernet",
-   "u": "/sg/shop/product/g1jv8zp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-10Gb-Ethernet-"
   },
   "G1JVGZP/A": {
    "cat": "mac",
@@ -1393,23 +1263,6 @@
    "t": "14-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU - Silver",
    "u": "/sg/shop/product/g1mh8zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Silver"
   },
-  "G1MJ7ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "2tb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2026",
-    "dimensionScreensize": "14inch",
-    "refurbClearModel": "macbookpro",
-    "tsMemorySize": "64gb"
-   },
-   "done": true,
-   "p": 5289.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-11-30T13:35:21+00:00",
-   "t": "14-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU, Nano-texture display - Silver",
-   "u": "/sg/shop/product/g1mj7zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Silver"
-  },
   "G1MK5ZP/A": {
    "cat": "mac",
    "d": {
@@ -1579,23 +1432,6 @@
    "since": "2026-11-19T16:20:26+00:00",
    "t": "14-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU - Space Black",
    "u": "/sg/shop/product/g1mm2zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Space-Black"
-  },
-  "G1MM3ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "2tb",
-    "dimensionColor": "spaceblack",
-    "dimensionRelYear": "2026",
-    "dimensionScreensize": "14inch",
-    "refurbClearModel": "macbookpro",
-    "tsMemorySize": "48gb"
-   },
-   "done": true,
-   "p": 4779.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-12-22T14:35:28+00:00",
-   "t": "14-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU, Nano-texture display - Space Black",
-   "u": "/sg/shop/product/g1mm3zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black"
   },
   "G1MM6ZP/A": {
    "cat": "mac",
@@ -2144,6 +1980,32 @@
     "t": "24-inch iMac Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet - Silver",
     "u": "/sg/shop/product/fcr24zp/a/refurbished-24-inch-imac-apple-m4-chip-with-10-core-cpu-and-10-core-gpu-gigabit-ethernet-silver"
    },
+   "FCX44ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "24gb"
+    },
+    "p": 1949.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Pro Chip with 12-Core CPU and 16-Core GPU, Gigabit Ethernet",
+    "u": "/sg/shop/product/fcx44zp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-12-Core-CPU-and-16-Core-GPU-Gigabit-Ethernet-"
+   },
+   "FCYT4ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "24gb"
+    },
+    "p": 1489.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
+    "u": "/sg/shop/product/fcyt4zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
+   },
    "FD2P4ZP/A": {
     "d": {
      "dimensionCapacity": "512gb",
@@ -2630,6 +2492,20 @@
     "t": "14-inch MacBook Pro Apple M5 Pro chip with 15-Core CPU and 16-Core GPU - Silver",
     "u": "/sg/shop/product/fgdn4zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-15%E2%80%91Core-CPU-and-16%E2%80%91Core-GPU-Silver"
    },
+   "FGDP4ZP/A": {
+    "d": {
+     "dimensionCapacity": "2tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2026",
+     "dimensionScreensize": "14inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "24gb"
+    },
+    "p": 3819.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "14-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU - Silver",
+    "u": "/sg/shop/product/fgdp4zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Silver"
+   },
    "FGDQ4ZP/A": {
     "d": {
      "dimensionCapacity": "2tb",
@@ -2657,6 +2533,20 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "14-inch MacBook Pro Apple M5 Pro chip with 15-Core CPU and 16-Core GPU - Space Black",
     "u": "/sg/shop/product/fgdr4zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-15%E2%80%91Core-CPU-and-16%E2%80%91Core-GPU-Space-Black"
+   },
+   "FGDT4ZP/A": {
+    "d": {
+     "dimensionCapacity": "2tb",
+     "dimensionColor": "spaceblack",
+     "dimensionRelYear": "2026",
+     "dimensionScreensize": "14inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "24gb"
+    },
+    "p": 3819.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "14-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU - Space Black",
+    "u": "/sg/shop/product/fgdt4zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Space-Black"
    },
    "FGDU4ZP/A": {
     "d": {
@@ -2895,6 +2785,32 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "MacBook Neo Apple A18 Pro chip with Touch ID - Blush",
     "u": "/sg/shop/product/fhfj4zp/a/13%E2%80%91inch-macbook-neo-blush"
+   },
+   "FU9D3ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "16gb"
+    },
+    "p": 979.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
+    "u": "/sg/shop/product/fu9d3zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
+   },
+   "FU9E3ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1229.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
+    "u": "/sg/shop/product/fu9e3zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
    },
    "FW0W3ZP/A": {
     "d": {
@@ -3511,6 +3427,71 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "14-inch MacBook Pro Apple M3 Max Chip with 16-Core CPU and 40-Core GPU - Space Black",
     "u": "/sg/shop/product/g1audzp/a/refurbished-14-inch-macbook-pro-apple-m3-max-chip-with-16%E2%80%91core-cpu-and-40%E2%80%91core-gpu-space-black"
+   },
+   "G1CF1ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "24gb"
+    },
+    "p": 1619.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, 10Gb Ethernet",
+    "u": "/sg/shop/product/g1cf1zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-10Gb-Ethernet-"
+   },
+   "G1CF2ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "32gb"
+    },
+    "p": 1739.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
+    "u": "/sg/shop/product/g1cf2zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
+   },
+   "G1CF4ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1109.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, 10Gb Ethernet",
+    "u": "/sg/shop/product/g1cf4zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-10Gb-Ethernet-"
+   },
+   "G1CF7ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1619.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
+    "u": "/sg/shop/product/g1cf7zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
+   },
+   "G1CF9ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "24gb"
+    },
+    "p": 1229.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
+    "u": "/sg/shop/product/g1cf9zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
    },
    "G1CT1ZP/A": {
     "d": {
@@ -4632,6 +4613,45 @@
     "t": "15-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Sky Blue",
     "u": "/sg/shop/product/g1hf4zp/a/refurbished-15-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-sky-blue"
    },
+   "G1JV4ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "64gb"
+    },
+    "p": 3729.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Pro Chip with 12-Core CPU and 16-Core GPU, 10Gb Ethernet",
+    "u": "/sg/shop/product/g1jv4zp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-12-Core-CPU-and-16-Core-GPU-10Gb-Ethernet-"
+   },
+   "G1JV8ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "48gb"
+    },
+    "p": 3479.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU, 10Gb Ethernet",
+    "u": "/sg/shop/product/g1jv8zp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-10Gb-Ethernet-"
+   },
+   "G1JV9ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "64gb"
+    },
+    "p": 3859.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU, Gigabit Ethernet",
+    "u": "/sg/shop/product/g1jv9zp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-Gigabit-Ethernet-"
+   },
    "G1JVKZP/A": {
     "d": {
      "dimensionCapacity": "2tb",
@@ -4644,6 +4664,32 @@
     "s": "2026-12-10T20:30:37+00:00",
     "t": "Mac mini Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU, 10Gb Ethernet",
     "u": "/sg/shop/product/g1jvkzp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-10Gb-Ethernet-"
+   },
+   "G1JX1ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "32gb"
+    },
+    "p": 2129.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
+    "u": "/sg/shop/product/g1jx1zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
+   },
+   "G1JX4ZP/A": {
+    "d": {
+     "dimensionCapacity": "2tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "32gb"
+    },
+    "p": 2709.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
+    "u": "/sg/shop/product/g1jx4zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
    },
    "G1K15ZP/A": {
     "d": {
@@ -4895,6 +4941,45 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "Mac mini Apple M4 Pro Chip with 12-Core CPU and 16-Core GPU, Gigabit Ethernet",
     "u": "/sg/shop/product/g1kzazp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-12-Core-CPU-and-16-Core-GPU-Gigabit-Ethernet-"
+   },
+   "G1KZBZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "24gb"
+    },
+    "p": 2379.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU, 10Gb Ethernet",
+    "u": "/sg/shop/product/g1kzbzp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-10Gb-Ethernet-"
+   },
+   "G1KZDZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "48gb"
+    },
+    "p": 3099.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU, 10Gb Ethernet",
+    "u": "/sg/shop/product/g1kzdzp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-10Gb-Ethernet-"
+   },
+   "G1KZLZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "refurbClearModel": "macmini",
+     "tsMemorySize": "48gb"
+    },
+    "p": 2709.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "Mac mini Apple M4 Pro Chip with 12-Core CPU and 16-Core GPU, Gigabit Ethernet",
+    "u": "/sg/shop/product/g1kzlzp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-12-Core-CPU-and-16-Core-GPU-Gigabit-Ethernet-"
    },
    "G1L00ZP/A": {
     "d": {
@@ -5190,6 +5275,20 @@
     "t": "14-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU, Nano-texture display - Silver",
     "u": "/sg/shop/product/g1mj3zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Silver"
    },
+   "G1MJ7ZP/A": {
+    "d": {
+     "dimensionCapacity": "2tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2026",
+     "dimensionScreensize": "14inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "64gb"
+    },
+    "p": 5289.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "14-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU, Nano-texture display - Silver",
+    "u": "/sg/shop/product/g1mj7zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Silver"
+   },
    "G1ML7ZP/A": {
     "d": {
      "dimensionCapacity": "1tb",
@@ -5203,6 +5302,62 @@
     "s": "2026-12-21T10:05:25+00:00",
     "t": "14-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU, Nano-texture display - Space Black",
     "u": "/sg/shop/product/g1ml7zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black"
+   },
+   "G1MLAZP/A": {
+    "d": {
+     "dimensionCapacity": "2tb",
+     "dimensionColor": "spaceblack",
+     "dimensionRelYear": "2026",
+     "dimensionScreensize": "14inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "24gb"
+    },
+    "p": 3609.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "14-inch MacBook Pro Apple M5 Pro chip with 15-Core CPU and 16-Core GPU - Space Black",
+    "u": "/sg/shop/product/g1mlazp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-15%E2%80%91Core-CPU-and-16%E2%80%91Core-GPU-Space-Black"
+   },
+   "G1MM3ZP/A": {
+    "d": {
+     "dimensionCapacity": "2tb",
+     "dimensionColor": "spaceblack",
+     "dimensionRelYear": "2026",
+     "dimensionScreensize": "14inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "48gb"
+    },
+    "p": 4779.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "14-inch MacBook Pro Apple M5 Pro chip with 18-Core CPU and 20-Core GPU, Nano-texture display - Space Black",
+    "u": "/sg/shop/product/g1mm3zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black"
+   },
+   "G1MN0ZP/A": {
+    "d": {
+     "dimensionCapacity": "2tb",
+     "dimensionColor": "spaceblack",
+     "dimensionRelYear": "2026",
+     "dimensionScreensize": "14inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "36gb"
+    },
+    "p": 5109.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "14-inch MacBook Pro Apple M5 Max chip with 18-Core CPU and 32-Core GPU, Nano-texture display - Space Black",
+    "u": "/sg/shop/product/g1mn0zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-32%E2%80%91Core-GPU-Nano-texture-display-Space-Black"
+   },
+   "G1MN5ZP/A": {
+    "d": {
+     "dimensionCapacity": "2tb",
+     "dimensionColor": "spaceblack",
+     "dimensionRelYear": "2026",
+     "dimensionScreensize": "14inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "128gb"
+    },
+    "p": 8429.0,
+    "s": "2026-12-23T10:10:36+00:00",
+    "t": "14-inch MacBook Pro Apple M5 Max chip with 18-Core CPU and 40-Core GPU, Nano-texture display - Space Black",
+    "u": "/sg/shop/product/g1mn5zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black"
    },
    "G1MW0ZP/A": {
     "d": {
