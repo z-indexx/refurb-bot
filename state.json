@@ -315,23 +315,6 @@
    "t": "Mac Studio Apple M3 Ultra chip with 28-Core CPU and 60-Core GPU",
    "u": "/sg/shop/product/fu973zp/a/Refurbished-Mac-Studio-Apple-M3-Ultra-chip-with-28%E2%80%91Core-CPU-and-60%E2%80%91Core-GPU"
   },
-  "FW0W3ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "256gb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2025",
-    "dimensionScreensize": "13inch",
-    "refurbClearModel": "macbookair",
-    "tsMemorySize": "16gb"
-   },
-   "done": true,
-   "p": 1239.0,
-   "s": "2026-12-21T10:05:25+00:00",
-   "since": "2026-12-26T04:05:27+00:00",
-   "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 8-Core GPU - Silver",
-   "u": "/sg/shop/product/fw0w3zp/a/refurbished-13-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-8%E2%80%91core-gpu-silver"
-  },
   "FW123ZP/A": {
    "cat": "mac",
    "d": {
@@ -2911,6 +2894,20 @@
     "s": "2026-12-23T10:10:36+00:00",
     "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
     "u": "/sg/shop/product/fu9e3zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
+   },
+   "FW0W3ZP/A": {
+    "d": {
+     "dimensionCapacity": "256gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2025",
+     "dimensionScreensize": "13inch",
+     "refurbClearModel": "macbookair",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1239.0,
+    "s": "2026-12-26T08:10:34+00:00",
+    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 8-Core GPU - Silver",
+    "u": "/sg/shop/product/fw0w3zp/a/refurbished-13-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-8%E2%80%91core-gpu-silver"
    },
    "FW0X3ZP/A": {
     "d": {
