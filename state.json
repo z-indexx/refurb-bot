@@ -349,6 +349,23 @@
    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 8-Core GPU - Silver",
    "u": "/sg/shop/product/fw0w3zp/a/refurbished-13-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-8%E2%80%91core-gpu-silver"
   },
+  "FW0Y3ZP/A": {
+   "cat": "mac",
+   "d": {
+    "dimensionCapacity": "256gb",
+    "dimensionColor": "starlight",
+    "dimensionRelYear": "2025",
+    "dimensionScreensize": "13inch",
+    "refurbClearModel": "macbookair",
+    "tsMemorySize": "16gb"
+   },
+   "done": true,
+   "p": 1239.0,
+   "s": "2026-12-27T12:25:29+00:00",
+   "since": "2026-12-27T12:30:46+00:00",
+   "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 8-Core GPU - Starlight",
+   "u": "/sg/shop/product/fw0y3zp/a/refurbished-13-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-8%E2%80%91core-gpu-starlight"
+  },
   "FW123ZP/A": {
    "cat": "mac",
    "d": {
@@ -918,6 +935,22 @@
    "since": "2026-12-05T02:05:21+00:00",
    "t": "Mac mini Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU, Gigabit Ethernet",
    "u": "/sg/shop/product/g1jvgzp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-Gigabit-Ethernet-"
+  },
+  "G1JX1ZP/A": {
+   "cat": "mac",
+   "d": {
+    "dimensionCapacity": "1tb",
+    "dimensionColor": "silver",
+    "dimensionRelYear": "2024",
+    "refurbClearModel": "macmini",
+    "tsMemorySize": "32gb"
+   },
+   "done": true,
+   "p": 2129.0,
+   "s": "2026-12-23T10:10:36+00:00",
+   "since": "2026-12-27T12:30:46+00:00",
+   "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
+   "u": "/sg/shop/product/g1jx1zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
   },
   "G1K10ZP/A": {
    "cat": "mac",
@@ -2978,20 +3011,6 @@
     "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Silver",
     "u": "/sg/shop/product/fw0x3zp/a/refurbished-13-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-silver"
    },
-   "FW0Y3ZP/A": {
-    "d": {
-     "dimensionCapacity": "256gb",
-     "dimensionColor": "starlight",
-     "dimensionRelYear": "2025",
-     "dimensionScreensize": "13inch",
-     "refurbClearModel": "macbookair",
-     "tsMemorySize": "16gb"
-    },
-    "p": 1239.0,
-    "s": "2026-12-27T12:25:29+00:00",
-    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 8-Core GPU - Starlight",
-    "u": "/sg/shop/product/fw0y3zp/a/refurbished-13-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-8%E2%80%91core-gpu-starlight"
-   },
    "FW103ZP/A": {
     "d": {
      "dimensionCapacity": "512gb",
@@ -4861,19 +4880,6 @@
     "s": "2026-12-10T20:30:37+00:00",
     "t": "Mac mini Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU, 10Gb Ethernet",
     "u": "/sg/shop/product/g1jvkzp/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-10Gb-Ethernet-"
-   },
-   "G1JX1ZP/A": {
-    "d": {
-     "dimensionCapacity": "1tb",
-     "dimensionColor": "silver",
-     "dimensionRelYear": "2024",
-     "refurbClearModel": "macmini",
-     "tsMemorySize": "32gb"
-    },
-    "p": 2129.0,
-    "s": "2026-12-23T10:10:36+00:00",
-    "t": "Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet",
-    "u": "/sg/shop/product/g1jx1zp/a/Refurbished-Mac-mini-Apple-M4-Chip-with-10-Core-CPU-and-10-Core-GPU-Gigabit-Ethernet-"
    },
    "G1JX4ZP/A": {
     "d": {
