@@ -420,6 +420,23 @@
    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 8-Core GPU - Midnight",
    "u": "/sg/shop/product/fw123zp/a/refurbished-13-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-8%E2%80%91core-gpu-midnight"
   },
+  "FW133ZP/A": {
+   "cat": "mac",
+   "d": {
+    "dimensionCapacity": "512gb",
+    "dimensionColor": "midnight",
+    "dimensionRelYear": "2025",
+    "dimensionScreensize": "13inch",
+    "refurbClearModel": "macbookair",
+    "tsMemorySize": "16gb"
+   },
+   "done": true,
+   "p": 1499.0,
+   "s": "2026-12-21T10:05:25+00:00",
+   "since": "2026-12-29T10:35:31+00:00",
+   "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Midnight",
+   "u": "/sg/shop/product/fw133zp/a/refurbished-13-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-midnight"
+  },
   "FW1L3ZP/A": {
    "cat": "mac",
    "d": {
@@ -3146,20 +3163,6 @@
     "s": "2026-12-21T10:05:25+00:00",
     "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Starlight",
     "u": "/sg/shop/product/fw103zp/a/refurbished-13-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-starlight"
-   },
-   "FW133ZP/A": {
-    "d": {
-     "dimensionCapacity": "512gb",
-     "dimensionColor": "midnight",
-     "dimensionRelYear": "2025",
-     "dimensionScreensize": "13inch",
-     "refurbClearModel": "macbookair",
-     "tsMemorySize": "16gb"
-    },
-    "p": 1499.0,
-    "s": "2026-12-21T10:05:25+00:00",
-    "t": "13-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Midnight",
-    "u": "/sg/shop/product/fw133zp/a/refurbished-13-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-midnight"
    },
    "FW1H3ZP/A": {
     "d": {
