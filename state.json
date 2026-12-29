@@ -1,10 +1,7 @@
 {
  "daily": {
-  "counts": {
-   "restock": 1,
-   "soldout": 2
-  },
-  "last": "2026-12-28"
+  "counts": {},
+  "last": "2026-12-29"
  },
  "families": {
   "mac": [
