@@ -206,40 +206,6 @@
    "t": "14-inch MacBook Pro Apple M5 chip with 10-Core CPU and 10-Core GPU - Silver",
    "u": "/sg/shop/product/fde64zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver"
   },
-  "FDH94ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "1tb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2026",
-    "dimensionScreensize": "13inch",
-    "refurbClearModel": "macbookair",
-    "tsMemorySize": "24gb"
-   },
-   "done": true,
-   "p": 2249.0,
-   "s": "2026-12-15T10:15:29+00:00",
-   "since": "2026-12-28T01:50:45+00:00",
-   "t": "13-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Silver",
-   "u": "/sg/shop/product/fdh94zp/a"
-  },
-  "FDHD4ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "1tb",
-    "dimensionColor": "starlight",
-    "dimensionRelYear": "2026",
-    "dimensionScreensize": "13inch",
-    "refurbClearModel": "macbookair",
-    "tsMemorySize": "24gb"
-   },
-   "done": true,
-   "p": 2249.0,
-   "s": "2026-12-01T10:40:27+00:00",
-   "since": "2026-12-05T02:35:19+00:00",
-   "t": "13-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Starlight",
-   "u": "/sg/shop/product/fdhd4zp/a"
-  },
   "FDVC4ZP/A": {
    "cat": "mac",
    "d": {
@@ -2399,6 +2365,20 @@
     "t": "13-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Silver",
     "u": "/sg/shop/product/fdh84zp/a"
    },
+   "FDH94ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2026",
+     "dimensionScreensize": "13inch",
+     "refurbClearModel": "macbookair",
+     "tsMemorySize": "24gb"
+    },
+    "p": 2249.0,
+    "s": "2026-12-29T12:20:34+00:00",
+    "t": "13-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Silver",
+    "u": "/sg/shop/product/fdh94zp/a"
+   },
    "FDHA4ZP/A": {
     "d": {
      "dimensionCapacity": "512gb",
@@ -2426,6 +2406,20 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "13-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Starlight",
     "u": "/sg/shop/product/fdhc4zp/a"
+   },
+   "FDHD4ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "starlight",
+     "dimensionRelYear": "2026",
+     "dimensionScreensize": "13inch",
+     "refurbClearModel": "macbookair",
+     "tsMemorySize": "24gb"
+    },
+    "p": 2249.0,
+    "s": "2026-12-29T12:20:34+00:00",
+    "t": "13-inch MacBook Air Apple M5 chip with 10-Core CPU and 10-Core GPU - Starlight",
+    "u": "/sg/shop/product/fdhd4zp/a"
    },
    "FDHE4ZP/A": {
     "d": {
@@ -4547,6 +4541,20 @@
     "t": "16-inch MacBook Pro Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU, Nano-texture display - Silver",
     "u": "/sg/shop/product/g1fqczp/a/Refurbished-16-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Silver"
    },
+   "G1FR3ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "16inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "36gb"
+    },
+    "p": 4589.0,
+    "s": "2026-12-29T12:20:34+00:00",
+    "t": "16-inch MacBook Pro Apple M4 Max Chip with 14-Core CPU and 32-Core GPU, Nano-texture display - Silver",
+    "u": "/sg/shop/product/g1fr3zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M4-Max-Chip-with-14%E2%80%91Core-CPU-and-32%E2%80%91Core-GPU-Nano-texture-display-Silver"
+   },
    "G1FS4ZP/A": {
     "d": {
      "dimensionCapacity": "2tb",
@@ -5857,6 +5865,20 @@
     "s": "2026-11-24T09:15:32+00:00",
     "t": "16-inch MacBook Pro Apple M5 Max chip with 18-Core CPU and 40-Core GPU, Nano-texture display - Space Black",
     "u": "/sg/shop/product/g1n24zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black"
+   },
+   "G1N25ZP/A": {
+    "d": {
+     "dimensionCapacity": "4tb",
+     "dimensionColor": "spaceblack",
+     "dimensionRelYear": "2026",
+     "dimensionScreensize": "16inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "64gb"
+    },
+    "p": 7929.0,
+    "s": "2026-12-29T12:20:34+00:00",
+    "t": "16-inch MacBook Pro Apple M5 Max chip with 18-Core CPU and 40-Core GPU, Nano-texture display - Space Black",
+    "u": "/sg/shop/product/g1n25zp/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black"
    }
   }
  },
