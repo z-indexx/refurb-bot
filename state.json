@@ -1,7 +1,7 @@
 {
  "daily": {
   "counts": {
-   "restock": 11,
+   "restock": 12,
    "soldout": 7
   },
   "last": "2026-12-29"
@@ -271,23 +271,6 @@
    "t": "Studio Display - Standard glass - Tilt- and height-adjustable stand",
    "u": "/sg/shop/product/ffew4zp/a/Refurbished-Studio-Display-Standard-glass-Tilt-and-height-adjustable-stand"
   },
-  "FGDN4ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "1tb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2026",
-    "dimensionScreensize": "14inch",
-    "refurbClearModel": "macbookpro",
-    "tsMemorySize": "24gb"
-   },
-   "done": true,
-   "p": 2969.0,
-   "s": "2026-12-29T04:20:40+00:00",
-   "since": "2026-12-29T04:25:27+00:00",
-   "t": "14-inch MacBook Pro Apple M5 Pro chip with 15-Core CPU and 16-Core GPU - Silver",
-   "u": "/sg/shop/product/fgdn4zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-15%E2%80%91Core-CPU-and-16%E2%80%91Core-GPU-Silver"
-  },
   "FLY33ZP/A": {
    "cat": "mac",
    "d": {
@@ -453,57 +436,6 @@
    "since": "2026-11-06T06:35:22+00:00",
    "t": "15-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Midnight",
    "u": "/sg/shop/product/fw1l3zp/a/Refurbished-15-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Midnight"
-  },
-  "FW2U3ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "512gb",
-    "dimensionColor": "spaceblack",
-    "dimensionRelYear": "2024",
-    "dimensionScreensize": "14inch",
-    "refurbClearModel": "macbookpro",
-    "tsMemorySize": "16gb"
-   },
-   "done": true,
-   "p": 1739.0,
-   "s": "2026-11-17T13:45:26+00:00",
-   "since": "2026-11-17T13:50:26+00:00",
-   "t": "14-inch MacBook Pro Apple M4 Chip with 10-Core CPU and 10-Core GPU - Space Black",
-   "u": "/sg/shop/product/fw2u3zp/a/refurbished-14-inch-macbook-pro-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-space-black"
-  },
-  "FW2V3ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "1tb",
-    "dimensionColor": "spaceblack",
-    "dimensionRelYear": "2024",
-    "dimensionScreensize": "14inch",
-    "refurbClearModel": "macbookpro",
-    "tsMemorySize": "16gb"
-   },
-   "done": true,
-   "p": 2059.0,
-   "s": "2026-11-21T00:10:33+00:00",
-   "since": "2026-11-24T07:50:26+00:00",
-   "t": "14-inch MacBook Pro Apple M4 Chip with 10-Core CPU and 10-Core GPU - Space Black",
-   "u": "/sg/shop/product/fw2v3zp/a/refurbished-14-inch-macbook-pro-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-space-black"
-  },
-  "FW2W3ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "512gb",
-    "dimensionColor": "silver",
-    "dimensionRelYear": "2024",
-    "dimensionScreensize": "14inch",
-    "refurbClearModel": "macbookpro",
-    "tsMemorySize": "16gb"
-   },
-   "done": true,
-   "p": 1739.0,
-   "s": null,
-   "since": "2026-11-05T10:40:31+00:00",
-   "t": "14-inch MacBook Pro Apple M4 Chip with 10-Core CPU and 10-Core GPU - Silver",
-   "u": "/sg/shop/product/fw2w3zp/a/refurbished-14-inch-macbook-pro-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-silver"
   },
   "FW2X3ZP/A": {
    "cat": "mac",
@@ -2799,6 +2731,20 @@
     "t": "Studio Display - Nano-texture glass - Tilt-adjustable stand",
     "u": "/sg/shop/product/fff14zp/a/Refurbished-Studio-Display-Nano-texture-glass-Tilt-adjustable-stand"
    },
+   "FGDN4ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2026",
+     "dimensionScreensize": "14inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "24gb"
+    },
+    "p": 2969.0,
+    "s": "2026-12-29T11:35:28+00:00",
+    "t": "14-inch MacBook Pro Apple M5 Pro chip with 15-Core CPU and 16-Core GPU - Silver",
+    "u": "/sg/shop/product/fgdn4zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-15%E2%80%91Core-CPU-and-16%E2%80%91Core-GPU-Silver"
+   },
    "FGDP4ZP/A": {
     "d": {
      "dimensionCapacity": "2tb",
@@ -3188,6 +3134,48 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "15-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Midnight",
     "u": "/sg/shop/product/fw1m3zp/a/refurbished-15-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-midnight"
+   },
+   "FW2U3ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "spaceblack",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "14inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1739.0,
+    "s": "2026-12-29T11:35:28+00:00",
+    "t": "14-inch MacBook Pro Apple M4 Chip with 10-Core CPU and 10-Core GPU - Space Black",
+    "u": "/sg/shop/product/fw2u3zp/a/refurbished-14-inch-macbook-pro-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-space-black"
+   },
+   "FW2V3ZP/A": {
+    "d": {
+     "dimensionCapacity": "1tb",
+     "dimensionColor": "spaceblack",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "14inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "16gb"
+    },
+    "p": 2059.0,
+    "s": "2026-12-29T11:35:28+00:00",
+    "t": "14-inch MacBook Pro Apple M4 Chip with 10-Core CPU and 10-Core GPU - Space Black",
+    "u": "/sg/shop/product/fw2v3zp/a/refurbished-14-inch-macbook-pro-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-space-black"
+   },
+   "FW2W3ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "silver",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "14inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1739.0,
+    "s": "2026-12-29T11:35:28+00:00",
+    "t": "14-inch MacBook Pro Apple M4 Chip with 10-Core CPU and 10-Core GPU - Silver",
+    "u": "/sg/shop/product/fw2w3zp/a/refurbished-14-inch-macbook-pro-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-silver"
    },
    "FWUC3ZP/A": {
     "d": {
