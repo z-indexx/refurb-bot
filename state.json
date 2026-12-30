@@ -1,6 +1,8 @@
 {
  "daily": {
-  "counts": {},
+  "counts": {
+   "soldout": 1
+  },
   "last": "2026-12-30"
  },
  "families": {
@@ -677,6 +679,23 @@
    "since": "2026-11-12T02:15:25+00:00",
    "t": "24-inch iMac Apple M4 Chip with 8-Core CPU and 8-Core GPU - Silver",
    "u": "/sg/shop/product/g1e24zp/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Silver"
+  },
+  "G1FD7ZP/A": {
+   "cat": "mac",
+   "d": {
+    "dimensionCapacity": "1tb",
+    "dimensionColor": "silver",
+    "dimensionRelYear": "2024",
+    "dimensionScreensize": "14inch",
+    "refurbClearModel": "macbookpro",
+    "tsMemorySize": "64gb"
+   },
+   "done": true,
+   "p": 5549.0,
+   "s": "2026-12-29T19:31:04+00:00",
+   "since": "2026-12-30T23:35:44+00:00",
+   "t": "14-inch MacBook Pro Apple M4 Max Chip with 16-Core CPU and 40-Core GPU - Silver",
+   "u": "/sg/shop/product/g1fd7zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M4-Max-Chip-with-16%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver"
   },
   "G1FE4ZP/A": {
    "cat": "mac",
@@ -4367,20 +4386,6 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "14-inch MacBook Pro Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU - Silver",
     "u": "/sg/shop/product/g1fc3zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Silver"
-   },
-   "G1FD7ZP/A": {
-    "d": {
-     "dimensionCapacity": "1tb",
-     "dimensionColor": "silver",
-     "dimensionRelYear": "2024",
-     "dimensionScreensize": "14inch",
-     "refurbClearModel": "macbookpro",
-     "tsMemorySize": "64gb"
-    },
-    "p": 5549.0,
-    "s": "2026-12-29T19:31:04+00:00",
-    "t": "14-inch MacBook Pro Apple M4 Max Chip with 16-Core CPU and 40-Core GPU - Silver",
-    "u": "/sg/shop/product/g1fd7zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M4-Max-Chip-with-16%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver"
    },
    "G1FE0ZP/A": {
     "d": {
