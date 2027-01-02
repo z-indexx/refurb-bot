@@ -461,23 +461,6 @@
    "t": "15-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Midnight",
    "u": "/sg/shop/product/fw1l3zp/a/Refurbished-15-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Midnight"
   },
-  "FW2U3ZP/A": {
-   "cat": "mac",
-   "d": {
-    "dimensionCapacity": "512gb",
-    "dimensionColor": "spaceblack",
-    "dimensionRelYear": "2024",
-    "dimensionScreensize": "14inch",
-    "refurbClearModel": "macbookpro",
-    "tsMemorySize": "16gb"
-   },
-   "done": true,
-   "p": 1739.0,
-   "s": "2026-12-29T19:31:04+00:00",
-   "since": "2027-01-02T18:10:30+00:00",
-   "t": "14-inch MacBook Pro Apple M4 Chip with 10-Core CPU and 10-Core GPU - Space Black",
-   "u": "/sg/shop/product/fw2u3zp/a/refurbished-14-inch-macbook-pro-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-space-black"
-  },
   "FW2W3ZP/A": {
    "cat": "mac",
    "d": {
@@ -3221,6 +3204,20 @@
     "s": "2026-11-21T00:10:33+00:00",
     "t": "15-inch MacBook Air Apple M4 chip with 10-Core CPU and 10-Core GPU - Midnight",
     "u": "/sg/shop/product/fw1m3zp/a/refurbished-15-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-midnight"
+   },
+   "FW2U3ZP/A": {
+    "d": {
+     "dimensionCapacity": "512gb",
+     "dimensionColor": "spaceblack",
+     "dimensionRelYear": "2024",
+     "dimensionScreensize": "14inch",
+     "refurbClearModel": "macbookpro",
+     "tsMemorySize": "16gb"
+    },
+    "p": 1739.0,
+    "s": "2027-01-02T18:15:27+00:00",
+    "t": "14-inch MacBook Pro Apple M4 Chip with 10-Core CPU and 10-Core GPU - Space Black",
+    "u": "/sg/shop/product/fw2u3zp/a/refurbished-14-inch-macbook-pro-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-space-black"
    },
    "FW2V3ZP/A": {
     "d": {
